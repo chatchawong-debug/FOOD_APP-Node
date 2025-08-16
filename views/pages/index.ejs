@@ -1,0 +1,31 @@
+<%- include('../partials/header') %>
+<h2>welcome to สารสนเทศอาหารไทย</h2>
+<p class="p1">"อาหารไทย รสชาติอร่อย"</p>
+<div class="slideshow-container">
+    <img id="slideshow-image" src="/image/image1.jpg" alt="pic homepage" class="center-image">
+</div>
+<%- include('../partials/footer') %>
+
+<script>
+    const images = ['image1.jpg', 'image2.jpg', 'image3.jpg', 'image4.jpg', 'image5.jpg', 'image6.jpg'];
+    let currentIndex = 0;
+    const slideshowImage = document.getElementById('slideshow-image');
+
+    function changeImage() {
+        // เพิ่มคลาส 'fade-out' เพื่อให้รูปภาพเริ่มเฟดออก
+        slideshowImage.classList.add('fade-out');
+
+        // ตั้งเวลาให้เปลี่ยนรูปภาพหลังจากเฟดออกเสร็จ (1000 มิลลิวินาที = 1 วินาที)
+        setTimeout(() => {
+            currentIndex = (currentIndex + 1) % images.length;
+            slideshowImage.src = `/image/${images[currentIndex]}`;
+            
+            // ลบคลาส 'fade-out' เพื่อให้รูปภาพใหม่เฟดเข้ามา
+            slideshowImage.classList.remove('fade-out');
+        }, 1000);
+    }
+
+    // ตั้งเวลาให้เปลี่ยนรูปภาพทุกๆ 4 วินาที
+    // (3 วินาทีสำหรับแสดงภาพ + 1 วินาทีสำหรับช่วงเฟด)
+    setInterval(changeImage, 4000);
+</script>

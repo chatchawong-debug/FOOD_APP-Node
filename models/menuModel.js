@@ -1,0 +1,40 @@
+// models/menuModel.js
+const menu = [
+  {
+    id: 1,
+    name: "ส้มตำไทย",
+    description: "รสดั้งเดิม เปรี้ยว เผ็ด เค็ม หวาน",
+    image: "/image/som-tam.jpg",
+    category: "ยำ/สลัด",
+    price: 40,
+    ingredients: "มะละกอดิบ มะเขือเทศ ถั่วฝักยาว พริกขี้หนู กุ้งแห้ง น้ำปลา",
+    region: "อีสาน",
+    cookingTime: 10,
+    difficulty: "ง่าย",
+  },
+  {
+    id: 2,
+    name: "ต้มยำกุ้ง",
+    category: "ต้ม/แกง",
+    price: 120,
+    description: "รสจัดจ้าน เปรี้ยว เผ็ด เค็ม หวาน กับ กุ้งแม่น้ำตัวโต",
+    ingredients: "กุ้งแม่น้ำ ตะไคร ้ ใบมะกรูด ข่า พริกขี้หนูแห้ง มะนาว",
+    cookingTime: 20,
+    difficulty: "ปานกลาง",
+    region: "กลาง",
+    image: "/image/tom-yum.webp",
+  },
+  {
+    id: 3,
+    name: "ผัดไทย",
+    price: 80,
+    description: "รสเปรี้ยวหวาน เสิร์ฟพร้อมกุ้งสดและถั่วงอก",
+    category: "อาหารคาว",
+    ingredients: "เส้นหมี่ กุ้ง ไข่ หน่อไผ่ ถั่วงอก น้ำตาลปี๊บ",
+    cookingTime: 15,
+    difficulty: "ง่าย",
+    region: "กลาง",
+    image: "/image/pad-thai.jpg",
+  },
+];
+module.exports = menu;

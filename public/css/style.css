@@ -1,0 +1,226 @@
+/* ---------------------------------------------------- */
+/* การตั้งค่าพื้นฐานสำหรับหน้าเว็บ */
+/* ---------------------------------------------------- */
+body {
+  font-family: "Sarabun", "Poppins", Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fcf8f3;
+  color: #333333;
+}
+
+/* ---------------------------------------------------- */
+/* การออกแบบส่วนหัว (Header) */
+/* ---------------------------------------------------- */
+header {
+  background-color: #ff914d;
+  color: #ffffff;
+  padding: 2rem 2rem;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* ---------------------------------------------------- */
+/* การออกแบบเมนูนำทาง (Navigation) */
+/* ---------------------------------------------------- */
+nav a {
+  color: #fff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  transition: color 0.3s ease-in-out, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffc107;
+  transform: scale(1.1);
+}
+
+/* ---------------------------------------------------- */
+/* การออกแบบส่วนเนื้อหาหลัก (Main Content) */
+/* ---------------------------------------------------- */
+.container {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  color: #ff914d;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background-color: #ffc107;
+  border-radius: 2px;
+}
+
+.p1 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #555555;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+/* ---------------------------------------------------- */
+/* การออกแบบตารางรายการอาหาร (Menu Grid) */
+/* ---------------------------------------------------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.menu-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding-bottom: 20px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.menu-card-body {
+  padding: 2rem;
+}
+
+.menu-card-body h3 {
+  margin-top: 0;
+  color: #ff914d;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.menu-card-body p {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.menu-card-body .price {
+  font-size: 1.2rem;
+  color: #2a2a2a;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.center-image {
+  display: block;
+  margin: 0 auto;
+  max-width: 50%;
+  height: auto;
+  border-radius: 20px;
+  width: 470px;
+  opacity: 1; /* ความทึบแสงเริ่มต้น 100% */
+  transition: opacity 1s ease-in-out; /* กำหนดการเปลี่ยนแบบค่อยๆ เป็นเวลา 1 วินาที */
+}
+
+.fade-out {
+    opacity: 0; /* ความทึบแสง 0% */
+}
+
+.btn-detail {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 15px;
+  background-color: #ffc107;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-detail:hover {
+  background-color: #ffa000;
+}
+
+/* ---------------------------------------------------- */
+/* หน้า detail.html */
+/* ---------------------------------------------------- */
+.detail-container {
+  max-width: 700px;
+  margin: 3rem auto;
+  text-align: center;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.detail-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 20px auto;
+  display: block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.detail-description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.btn-back {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ff914d;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-back:hover {
+  background: #ffa000;
+  transform: translateY(-3px);
+}
+
+/* ---------------------------------------------------- */
+/* การออกแบบส่วนท้าย (Footer) */
+/* ---------------------------------------------------- */
+footer {
+  background-color: #ff914d;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 4rem;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
